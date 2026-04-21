@@ -1,0 +1,16 @@
+export interface Song {
+  id: number;
+  title: string;
+  artist: string;
+  album: string;
+  genre: string;
+  url: string;
+}
+
+export interface CreateSongRequest {
+  title: string;
+  artist: string;
+  album: string;
+  genre: string;
+  url: string;
+}
